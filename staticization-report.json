@@ -1,0 +1,15 @@
+{
+  "ok": true,
+  "project": "project-13112287",
+  "generated_at": "2026-08-20 13:54:19",
+  "chrome": "E:\\playwright-browsers\\chromium-1187\\chrome-win\\chrome.exe",
+  "routes": [
+    "/",
+    "/about",
+    "/calendar",
+    "/comics",
+    "/faq"
+  ],
+  "route_count": 5,
+  "missing_assets": []
+}
